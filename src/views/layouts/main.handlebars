@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{#if title}}{{title}} | {{/if}}E-Commerce</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="/" class="logo">🛒 E-Commerce</a>
+            <nav>
+                <a href="/productos">📦 Productos</a>
+                <a href="/productos/create">➕ Nuevo Producto</a>
+                <a href="/cart">🛒 Mi Carrito</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        {{{body}}}
+    </main>
+
+    <footer>
+        <p>E-Commerce &copy; 2026 — Todos los derechos reservados</p>
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/realtime.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "title": "Smartphone Galaxy S24",
+    "description": "Smartphone Samsung Galaxy S24 con pantalla AMOLED de 6.2 pulgadas, 128GB y camara de 50MP",
+    "code": "ELEC-001",
+    "price": 899.99,
+    "status": true,
+    "stock": 25,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/galaxy-s24-1.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Laptop HP Pavilion 15",
+    "description": "Laptop HP Pavilion con procesador Intel Core i7, 16GB RAM, 512GB SSD y pantalla Full HD de 15.6 pulgadas",
+    "code": "ELEC-002",
+    "price": 1249.99,
+    "status": true,
+    "stock": 10,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/hp-pavilion-1.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Auriculares Sony WH-1000XM5",
+    "description": "Auriculares inalambricos con cancelacion de ruido activa, 30 horas de bateria y audio de alta resolucion",
+    "code": "ELEC-003",
+    "price": 349.99,
+    "status": true,
+    "stock": 40,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/sony-xm5-1.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Camiseta Algodon Premium",
+    "description": "Camiseta de algodon organico 100%, corte regular, disponible en multiples colores. Talla M",
+    "code": "ROPA-001",
+    "price": 29.99,
+    "status": true,
+    "stock": 150,
+    "category": "ropa",
+    "thumbnails": [
+      "https://example.com/img/camiseta-1.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Jeans Levis 501 Original",
+    "description": "Jeans clasicos Levis 501 de corte recto, tela denim resistente, color azul indigo",
+    "code": "ROPA-002",
+    "price": 79.99,
+    "status": true,
+    "stock": 60,
+    "category": "ropa",
+    "thumbnails": [
+      "https://example.com/img/levis-501-1.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Zapatillas Nike Air Max 90",
+    "description": "Zapatillas deportivas Nike Air Max 90 con amortiguacion Air visible, diseno retro iconico",
+    "code": "ROPA-003",
+    "price": 139.99,
+    "status": true,
+    "stock": 35,
+    "category": "ropa",
+    "thumbnails": [
+      "https://example.com/img/airmax90-1.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Cafetera Nespresso Vertuo",
+    "description": "Cafetera de capsulas Nespresso Vertuo Next con tecnologia Centrifusion para cafe y espresso",
+    "code": "HOGAR-001",
+    "price": 199.99,
+    "status": true,
+    "stock": 20,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/nespresso-1.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Aspiradora Robot iRobot Roomba",
+    "description": "Robot aspirador inteligente con navegacion por sensores, control por app y programacion semanal",
+    "code": "HOGAR-002",
+    "price": 449.99,
+    "status": true,
+    "stock": 8,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/roomba-1.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Juego de Sabanas 400 Hilos",
+    "description": "Set de sabanas de algodon egipcio de 400 hilos, incluye sabana ajustable, encimera y 2 fundas. Tamano Queen",
+    "code": "HOGAR-003",
+    "price": 89.99,
+    "status": true,
+    "stock": 45,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/sabanas-1.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Silla Ergonomica de Oficina",
+    "description": "Silla de oficina con soporte lumbar ajustable, apoyabrazos 4D, malla transpirable y mecanismo de reclinacion",
+    "code": "HOGAR-004",
+    "price": 359.99,
+    "status": true,
+    "stock": 12,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/silla-ergo-1.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Tablet iPad Air M2",
+    "description": "Apple iPad Air con chip M2, pantalla Liquid Retina de 10.9 pulgadas, 256GB, compatible con Apple Pencil",
+    "code": "ELEC-004",
+    "price": 749.99,
+    "status": true,
+    "stock": 15,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/ipad-air-1.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Chaqueta Impermeable North Face",
+    "description": "Chaqueta impermeable y cortavientos con capucha, ideal para actividades al aire libre, talla L",
+    "code": "ROPA-004",
+    "price": 189.99,
+    "status": false,
+    "stock": 0,
+    "category": "ropa",
+    "thumbnails": [
+      "https://example.com/img/northface-1.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Licuadora Ninja Professional",
+    "description": "Licuadora de alto rendimiento con 1100 watts, 3 velocidades, jarra de 72oz y cuchillas de acero inoxidable",
+    "code": "HOGAR-005",
+    "price": 99.99,
+    "status": true,
+    "stock": 30,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/ninja-1.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Monitor LG UltraWide 34 pulgadas",
+    "description": "Monitor curvo ultrawide de 34 pulgadas, resolucion WQHD 3440x1440, panel IPS, 144Hz para gaming y productividad",
+    "code": "ELEC-005",
+    "price": 599.99,
+    "status": false,
+    "stock": 0,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/lg-ultrawide-1.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Mochila Samsonite Urban",
+    "description": "Mochila ejecutiva con compartimento acolchado para laptop de hasta 15.6 pulgadas, resistente al agua",
+    "code": "ROPA-005",
+    "price": 69.99,
+    "status": true,
+    "stock": 50,
+    "category": "ropa",
+    "thumbnails": [
+      "https://example.com/img/samsonite-1.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Smartwatch Apple Watch Series 9",
+    "description": "Reloj inteligente con sensor de oxigeno en sangre, ECG, GPS integrado, caja de aluminio de 45mm",
+    "code": "ELEC-006",
+    "price": 429.99,
+    "status": true,
+    "stock": 18,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/apple-watch-1.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Set de Ollas Acero Inoxidable",
+    "description": "Juego de 10 piezas de ollas y sartenes de acero inoxidable con fondo encapsulado, aptas para induccion",
+    "code": "HOGAR-006",
+    "price": 159.99,
+    "status": true,
+    "stock": 22,
+    "category": "hogar",
+    "thumbnails": [
+      "https://example.com/img/ollas-1.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Teclado Mecanico Logitech G Pro",
+    "description": "Teclado mecanico gaming con switches GX Blue, retroiluminacion RGB, diseno compacto TKL y cable USB-C",
+    "code": "ELEC-007",
+    "price": 129.99,
+    "status": true,
+    "stock": 0,
+    "category": "electronica",
+    "thumbnails": [
+      "https://example.com/img/logitech-gpro-1.jpg"
+    ]
+  }
+]

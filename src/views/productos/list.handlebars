@@ -1,0 +1,16 @@
+<h1>Listado de productos</h1>
+
+<a href="/productos/create" class="btn btn-primary btn-sm" style="margin-bottom:16px;display:inline-block;">➕ Nuevo Producto</a>
+
+<ul>
+    {{#each productos}}
+    <li>
+        <strong>{{title}}</strong> — ${{price}} — Stock: {{stock}}
+        <a href="/productos/{{id}}" class="btn btn-outline btn-sm">Ver</a>
+        <a href="/productos/edit/{{id}}" class="btn btn-outline btn-sm">Editar</a>
+        <form action="/productos/{{id}}?_method=DELETE" method="POST" style="display:inline;">
+            <button class="btn btn-danger btn-sm">Eliminar</button>
+        </form>
+    </li>
+    {{/each}}
+</ul>

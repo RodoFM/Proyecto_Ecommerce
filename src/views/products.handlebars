@@ -1,0 +1,80 @@
+<section class="products-page">
+    <div class="page-header">
+        <h1>📦 Catálogo de Productos</h1>
+        <p class="subtitle">Página {{page}} de {{totalPages}} — {{totalProducts}} productos encontrados</p>
+    </div>
+
+    {{#if filters}}
+    <div class="active-filters">
+        {{#if filters.query}}<span class="filter-tag">Filtro: {{filters.query}}</span>{{/if}}
+        {{#if filters.sort}}<span class="filter-tag">Orden: {{filters.sort}}</span>{{/if}}
+    </div>
+    {{/if}}
+
+    {{#if (gt products.length 0)}}
+    <div class="products-grid">
+        {{#each products}}
+        <div class="product-card" data-product-id="{{_id}}">
+            <div class="product-image">
+                {{#if thumbnails.[0]}}
+                <img src="{{thumbnails.[0]}}" alt="{{title}}" loading="lazy">
+                {{else}}
+                <div class="no-image">📷</div>
+                {{/if}}
+            </div>
+            <div class="product-info">
+                <span class="product-category">{{category}}</span>
+                <h3 class="product-title">
+                    <a href="/productos/{{id}}">{{title}}</a>
+                </h3>
+                <p class="product-price">${{price}}</p>
+                <div class="product-meta">
+                    {{#if status}}
+                    <span class="stock-badge in-stock">Stock: {{stock}}</span>
+                    {{else}}
+                    <span class="stock-badge out-of-stock">Sin stock</span>
+                    {{/if}}
+                </div>
+                <div class="product-actions">
+                    <a href="/productos/{{id}}" class="btn btn-primary btn-sm">Ver detalle</a>
+                </div>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+
+    <!-- Paginación -->
+    <div class="pagination">
+        {{#if hasPrevPage}}
+        <a href="/productos?page={{prevPage}}{{#if queryString}}&{{queryString}}{{/if}}" class="btn btn-outline">
+            ← Anterior
+        </a>
+        {{else}}
+        <span class="btn btn-outline btn-disabled">← Anterior</span>
+        {{/if}}
+
+        <div class="page-numbers">
+            {{#each pages}}
+            {{#if this.active}}
+            <span class="page-number current">{{this.number}}</span>
+            {{else}}
+            <a href="/productos?page={{this.number}}{{#if ../queryString}}&{{../queryString}}{{/if}}" class="page-number">{{this.number}}</a>
+            {{/if}}
+            {{/each}}
+        </div>
+
+        {{#if hasNextPage}}
+        <a href="/productos?page={{nextPage}}{{#if queryString}}&{{queryString}}{{/if}}" class="btn btn-outline">
+            Siguiente →
+        </a>
+        {{else}}
+        <span class="btn btn-outline btn-disabled">Siguiente →</span>
+        {{/if}}
+    </div>
+    {{else}}
+    <div class="empty-state">
+        <p>😕 No se encontraron productos.</p>
+        <a href="/productos" class="btn btn-primary">Ver todos los productos</a>
+    </div>
+    {{/if}}
+</section>
